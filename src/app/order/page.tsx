@@ -310,7 +310,7 @@ export default function OrderPage() {
 
             {orderStatus === 'success' && (
               <div className="bg-green-100 text-green-800 text-sm p-3 rounded mb-4">
-                Order placed! We'll contact you soon.
+                Order placed! We&apos;ll contact you soon.
               </div>
             )}
             {orderStatus === 'error' && (

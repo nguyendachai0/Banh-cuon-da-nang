@@ -107,7 +107,7 @@ export default function ReservePage() {
               {submitStatus === 'success' && (
                 <div className="bg-green-50 border border-green-200 text-green-800 px-4 py-3 rounded-lg mb-6">
                   <p className="font-semibold">Reservation Confirmed!</p>
-                  <p className="text-sm">We'll contact you shortly to confirm your booking.</p>
+                  <p className="text-sm">We&apos;ll contact you shortly to confirm your booking.</p>
                 </div>
               )}
 

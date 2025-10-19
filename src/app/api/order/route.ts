@@ -99,7 +99,7 @@ function transformToSapoPayload(order: OrderRequest): SapoOrderPayload {
 export async function POST(request: NextRequest) {
   try {
     // Rate limiting check (in production, use a proper rate limiter like Upstash)
-    const ip = request.ip || request.headers.get('x-forwarded-for') || 'unknown'
+    // const ip = request.ip || request.headers.get('x-forwarded-for') || 'unknown'
     
     // Parse request body
     const body = await request.json()
